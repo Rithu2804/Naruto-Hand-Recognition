@@ -38,34 +38,47 @@ Project Structure
 
 Naruto-Hand-Gesture-Recognition/
 │
+
 ├── main.py
+
 ├── HandTrackingModule.py
+
 ├── test1.png
+
 ├── chidori.png
+
 ├── requirements.txt
+
 ├── README.md
+
 └── .gitignore
 
 
 Installation and Setup
 
 1. Clone the repository
+   
 git clone https://github.com/Rithu2804/Naruto-Hand-Recognition.git
 
 2. Navigate to the project directory
+
 cd Naruto-Hand-Recognition
 
 3. Create a virtual environment
+
 python -m venv handenv
 
 4. Activate the virtual environment
+   
 For Windows:
 handenv\Scripts\activate
 
 5. Install dependencies
+
 pip install -r requirements.txt
 
 6. Run the project
+   
 python main.py
 
 Make sure your webcam is connected and accessible.
